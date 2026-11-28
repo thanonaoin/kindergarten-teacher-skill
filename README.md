@@ -84,4 +84,4 @@ One real task so far: *"code an animation for a funny, absurd, educational Reels
 
 ## License
 
-MIT
+Thanon Ao-in
